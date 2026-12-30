@@ -1,3 +1,12 @@
 {
-    "folder-color.pathColors": []
+    "folder-color.pathColors": [
+        {
+            "folderPath": "langfuse-cloud-demo\\Phase 1 — Langfuse Foundations and LLM Observability\\Chapter 2 — Real LLM Observability with LangChain + Groq + Langfuse Cloud\\",
+            "color": "foldercolorizer.color_afaf00"
+        },
+        {
+            "folderPath": "langfuse-cloud-demo\\Phase 1 — Langfuse Foundations and LLM Observability\\Chapter 1 — Langfuse Fundamentals and Setup\\",
+            "color": "foldercolorizer.color_5f5faf"
+        }
+    ]
 }
